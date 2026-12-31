@@ -11,3 +11,4 @@ const button=document.getElementById("addBtn").addEventListener('click',()=>{
     n1.value="";
     n2.value="";
 })
+console.log("shiv")
